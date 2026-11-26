@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doğapark Petshop | Batıkent AVM Şanlıurfa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pine: #163528;
+      --moss: #2f6a4a;
+      --sand: #eef5ef;
+      --lime: #b7e4c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Outfit, sans-serif; background: var(--sand); color: var(--pine); }
+    a { color: inherit; text-decoration: none; }
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      align-items: end;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(22,53,40,.2) 10%, rgba(22,53,40,.9) 100%),
+        url("https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1800&q=80") center/cover;
+      overflow: hidden;
+      position: relative;
+    }
+    .leaf {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 180px;
+      background: linear-gradient(transparent, rgba(22,53,40,.55));
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; padding: clamp(1.5rem, 5vw, 4rem); max-width: 900px; }
+    .brand {
+      font-family: Fraunces, serif;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      line-height: .92;
+      animation: fadeup .85s ease both;
+    }
+    .hero h1 {
+      font-family: Fraunces, serif;
+      font-weight: 600;
+      font-size: clamp(1.2rem, 2.6vw, 1.75rem);
+      margin-top: 1rem;
+      max-width: 18ch;
+      animation: fadeup .85s ease .2s both;
+    }
+    .hero p {
+      margin-top: .75rem;
+      max-width: 38ch;
+      color: rgba(255,255,255,.9);
+      animation: fadeup .85s ease .35s both;
+    }
+    .cta { margin-top: 1.5rem; display: flex; gap: .7rem; flex-wrap: wrap; animation: fadeup .85s ease .5s both; }
+    .btn {
+      padding: .9rem 1.35rem;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: transform .2s ease, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-a { background: var(--lime); color: var(--pine); }
+    .btn-b { border: 1px solid rgba(255,255,255,.65); }
+    @keyframes fadeup {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: none; }
+    }
+    section { padding: clamp(3rem, 7vw, 5rem) clamp(1.2rem, 4vw, 3rem); }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    h2 { font-family: Fraunces, serif; font-size: clamp(1.7rem, 3.5vw, 2.4rem); margin-bottom: .5rem; }
+    .lead { max-width: 48ch; color: #456352; margin-bottom: 1.8rem; }
+    .cols { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    .cols article { padding-top: 1rem; border-top: 3px solid var(--moss); }
+    .cols h3 { font-family: Fraunces, serif; margin-bottom: .35rem; }
+    .cols p { color: #456352; }
+    .contact { background: linear-gradient(135deg, #163528, #2f6a4a 70%, #40916c); color: #fff; }
+    .contact .lead { color: rgba(255,255,255,.88); }
+    .grid3 { display: grid; gap: 1.3rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .contact a { text-decoration: underline; text-underline-offset: 3px; }
+    footer { text-align: center; padding: 1.2rem; color: #5d7668; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="leaf"></div>
+    <div class="hero-inner">
+      <p class="brand">Doğapark</p>
+      <h1>Batıkent AVM’de pet shop</h1>
+      <p>Alışverişinizi yaparken dostlarınızın mamalarını ve ihtiyaçlarını da alın.</p>
+      <div class="cta">
+        <a class="btn btn-a" href="tel:+905307604758">0530 760 47 58</a>
+        <a class="btn btn-b" href="#iletisim">AVM içi konum</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Kolay ulaşım, pratik alışveriş</h2>
+      <p class="lead">Batıkent AVM zemin katta, günlük pet ihtiyaçlarınız için uygun konumdayız.</p>
+      <div class="cols">
+        <article><h3>Mama & kum</h3><p>Temel kedi-köpek ürünleri ve bakım malzemeleri.</p></article>
+        <article><h3>Aksesuar</h3><p>Tasmalar, kaplar, oyuncaklar ve daha fazlası.</p></article>
+        <article><h3>AVM konforu</h3><p>Park yeri ve alışveriş rotanıza kolayca eklenir.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="iletisim">
+    <div class="wrap">
+      <h2>Bizi bulun</h2>
+      <p class="lead">Zemin katta Doğapark Petshop.</p>
+      <div class="grid3">
+        <div><strong>Adres</strong><br />Batıkent AVM içi, Zemin kat<br />Akabe, Şanlıurfa</div>
+        <div><strong>Telefon</strong><br /><a href="tel:+905307604758">0530 760 47 58</a></div>
+        <div><strong>Saatler</strong><br />Pzt–Cmt 08:30–20:30<br />Pazar 11:05–17:30</div>
+      </div>
+    </div>
+  </section>
+  <footer>Doğapark Petshop · Batıkent AVM · Şanlıurfa</footer>
+</body>
+</html>

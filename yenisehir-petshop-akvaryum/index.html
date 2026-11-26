@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yenişehir Petshop ve Akvaryum | Viranşehir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --soil: #1f2a1c;
+      --leaf: #3f6b3a;
+      --sun: #f2c14e;
+      --mist: #f3f6ef;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Figtree, sans-serif; background: var(--mist); color: var(--soil); }
+    a { color: inherit; text-decoration: none; }
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      align-items: end;
+      color: #fff;
+      background:
+        linear-gradient(160deg, rgba(31,42,28,.25), rgba(31,42,28,.88)),
+        url("https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=1800&q=80") center/cover;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 40vw;
+      height: 40vw;
+      right: -8vw;
+      top: -8vw;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242,193,78,.35), transparent 65%);
+      animation: pulse 7s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: .7; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      padding: clamp(1.5rem, 5vw, 4rem);
+      max-width: 880px;
+    }
+    .brand {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.2rem, 6.5vw, 4.4rem);
+      line-height: .95;
+      letter-spacing: -.03em;
+      animation: up .8s ease both;
+    }
+    .hero h1 {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: clamp(1.15rem, 2.5vw, 1.7rem);
+      margin-top: 1rem;
+      max-width: 20ch;
+      animation: up .8s ease .2s both;
+    }
+    .hero p {
+      margin-top: .8rem;
+      max-width: 40ch;
+      color: rgba(255,255,255,.9);
+      animation: up .8s ease .35s both;
+    }
+    .cta { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; animation: up .8s ease .5s both; }
+    .btn {
+      padding: .85rem 1.3rem;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: transform .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-main { background: var(--sun); color: var(--soil); }
+    .btn-line { border: 1.5px solid rgba(255,255,255,.7); }
+    @keyframes up {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: none; }
+    }
+    section { padding: clamp(3rem, 7vw, 5rem) clamp(1.2rem, 4vw, 3rem); }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    h2 {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: clamp(1.6rem, 3.4vw, 2.3rem);
+      margin-bottom: .5rem;
+    }
+    .lead { max-width: 50ch; color: #4d5c48; margin-bottom: 1.8rem; }
+    .list { display: grid; gap: 1rem; }
+    .list article {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1rem;
+      align-items: start;
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(63,107,58,.2);
+    }
+    .num {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: 1.4rem;
+      color: var(--leaf);
+      font-weight: 800;
+    }
+    .contact {
+      background: linear-gradient(120deg, #1f2a1c, #3f6b3a);
+      color: #fff;
+    }
+    .contact .lead { color: rgba(255,255,255,.85); }
+    .grid3 { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .contact a { text-decoration: underline; text-underline-offset: 3px; }
+    footer { text-align: center; padding: 1.2rem; color: #667560; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="brand">Yenişehir Petshop</p>
+      <h1>Viranşehir’de pet ve akvaryum adresi</h1>
+      <p>Her gün 09:00–23:00 açık. Canlı hayvan, mama ve bakım ürünlerinde yanınızdayız.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+905423617775">0542 361 77 75</a>
+        <a class="btn btn-line" href="#iletisim">Yol tarifi</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Neden biz?</h2>
+      <p class="lead">Pet shop, akvaryum ve temel pet hizmetlerini bir arada sunuyoruz.</p>
+      <div class="list">
+        <article><span class="num">01</span><div><h3>Canlı çeşitlilik</h3><p>Kuş, balık ve diğer dostlar için güvenilir seçenekler.</p></div></article>
+        <article><span class="num">02</span><div><h3>Akvaryum desteği</h3><p>Kurulum ve ürün seçiminde pratik öneriler.</p></div></article>
+        <article><span class="num">03</span><div><h3>Uzun saatler</h3><p>Haftanın her günü 09:00–23:00 hizmet.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="iletisim">
+    <div class="wrap">
+      <h2>İletişim</h2>
+      <p class="lead">Mağazamıza uğrayın veya telefonla yazın.</p>
+      <div class="grid3">
+        <div><strong>Adres</strong><br />1626. Sk. No:15/B<br />Yenişehir, Viranşehir / Şanlıurfa</div>
+        <div><strong>Telefon</strong><br /><a href="tel:+905423617775">0542 361 77 75</a></div>
+        <div><strong>Saatler</strong><br />Her gün 09:00–23:00</div>
+      </div>
+    </div>
+  </section>
+  <footer>Yenişehir Petshop ve Akvaryum · Viranşehir / Şanlıurfa</footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Çağlayan Petshop | Urfa City AVM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --charcoal: #1e2930;
+      --mint: #5fb9a8;
+      --sky: #dceff0;
+      --deep: #0f3d3e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Source Sans 3", sans-serif; background: var(--sky); color: var(--charcoal); }
+    a { color: inherit; text-decoration: none; }
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      align-items: end;
+      color: #fff;
+      background:
+        linear-gradient(175deg, rgba(15,61,62,.25), rgba(15,61,62,.9)),
+        url("https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1800&q=80") center/cover;
+      position: relative;
+      overflow: hidden;
+    }
+    .wave {
+      position: absolute;
+      left: 0; right: 0; bottom: -2px;
+      height: 70px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80'%3E%3Cpath fill='%23dceff0' d='M0,32 C240,80 480,0 720,32 C960,64 1200,80 1440,32 L1440,80 L0,80 Z'/%3E%3C/svg%3E") center/cover no-repeat;
+      animation: wave 8s ease-in-out infinite alternate;
+    }
+    @keyframes wave {
+      from { transform: translateX(-12px); }
+      to { transform: translateX(12px); }
+    }
+    .hero-inner { position: relative; z-index: 1; padding: clamp(1.5rem, 5vw, 4rem); padding-bottom: clamp(3.5rem, 8vw, 6rem); max-width: 900px; }
+    .brand {
+      font-family: Lexend, sans-serif;
+      font-size: clamp(2.3rem, 6.8vw, 4.4rem);
+      line-height: .95;
+      letter-spacing: -.03em;
+      animation: up .85s ease both;
+    }
+    .hero h1 {
+      font-family: Lexend, sans-serif;
+      font-size: clamp(1.15rem, 2.5vw, 1.65rem);
+      margin-top: 1rem;
+      max-width: 18ch;
+      animation: up .85s ease .2s both;
+    }
+    .hero p { margin-top: .8rem; max-width: 40ch; color: rgba(255,255,255,.9); animation: up .85s ease .35s both; }
+    .cta { margin-top: 1.5rem; display: flex; gap: .7rem; flex-wrap: wrap; animation: up .85s ease .5s both; }
+    .btn { padding: .85rem 1.25rem; border-radius: 10px; font-weight: 600; transition: transform .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-a { background: var(--mint); color: var(--deep); }
+    .btn-b { border: 1.5px solid rgba(255,255,255,.7); }
+    @keyframes up {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: none; }
+    }
+    section { padding: clamp(3rem, 7vw, 5rem) clamp(1.2rem, 4vw, 3rem); }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    h2 { font-family: Lexend, sans-serif; font-size: clamp(1.6rem, 3.3vw, 2.2rem); margin-bottom: .5rem; }
+    .lead { max-width: 48ch; color: #52656d; margin-bottom: 1.8rem; }
+    .cols { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .cols article { padding-top: 1rem; border-top: 3px solid var(--mint); }
+    .cols h3 { font-family: Lexend, sans-serif; margin-bottom: .35rem; }
+    .cols p { color: #52656d; }
+    .contact { background: linear-gradient(120deg, #0f3d3e, #1a6a68 55%, #5fb9a8); color: #fff; }
+    .contact .lead { color: rgba(255,255,255,.88); }
+    .grid3 { display: grid; gap: 1.3rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .contact a { text-decoration: underline; text-underline-offset: 3px; }
+    footer { text-align: center; padding: 1.2rem; color: #60757c; font-size: .85rem; background: var(--sky); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wave" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="brand">Çağlayan Petshop</p>
+      <h1>Urfa City AVM’de pet alışverişi</h1>
+      <p>Esentepe’de AVM konforunda mama, aksesuar ve pet ürünleri.</p>
+      <div class="cta">
+        <a class="btn btn-a" href="tel:+904142150349">0414 215 03 49</a>
+        <a class="btn btn-b" href="#iletisim">AVM konumu</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Alışverişinizi tamamlayın</h2>
+      <p class="lead">Urfa City AVM içinde, yolunuzun üstünde pratik pet shop.</p>
+      <div class="cols">
+        <article><h3>Mama & kum</h3><p>Günlük ihtiyaçlar için temel ürünler.</p></article>
+        <article><h3>Aksesuar</h3><p>Oyuncak, kap ve bakım malzemeleri.</p></article>
+        <article><h3>AVM saati</h3><p>Her gün 10:00–22:00 açık.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="iletisim">
+    <div class="wrap">
+      <h2>Bizi bulun</h2>
+      <p class="lead">Urfa City AVM, Esentepe.</p>
+      <div class="grid3">
+        <div><strong>Adres</strong><br />Urfa City AVM<br />Esentepe, Şanlıurfa</div>
+        <div><strong>Telefon</strong><br /><a href="tel:+904142150349">0414 215 03 49</a></div>
+        <div><strong>Saatler</strong><br />Her gün 10:00–22:00</div>
+      </div>
+    </div>
+  </section>
+  <footer>Çağlayan Petshop · Urfa City AVM · Şanlıurfa</footer>
+</body>
+</html>
